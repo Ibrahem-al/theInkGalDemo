@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:soft-travesseiro-31c194.netlify.app)",
+      "WebFetch(domain:www.facebook.com)",
+      "WebFetch(domain:colorlib.com)",
+      "WebFetch(domain:www.cyberoptik.net)",
+      "WebFetch(domain:www.djournal.com)",
+      "WebFetch(domain:www.tiktok.com)",
+      "Bash(mkdir:*)",
+      "Bash(rm -f src/index.css src/App.css src/assets/react.svg src/assets/vite.svg src/assets/hero.png public/icons.svg)",
+      "Bash(mv:*)",
+      "Bash(curl -s http://localhost:5173)"
+    ]
+  }
+}
